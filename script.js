@@ -10,8 +10,8 @@ function gioca(idCella) {
     if (turnoGiocatore1) {
         bottone.innerHTML = "X";
     } 
-        else {
-            bottone.innerHTML = "O";
+    else {
+        bottone.innerHTML = "O";
     }
     mosseEffettuate++;
     
@@ -21,8 +21,8 @@ function gioca(idCella) {
     if (turnoGiocatore1) {
         vincitore = "Giocatore 1";
     } 
-        else {
-            vincitore = "Giocatore 2";
+    else {
+        vincitore = "Giocatore 2";
     }
     giocoTerminato = true;
     alert(`Il vincitore è: ${vincitore}!`);
